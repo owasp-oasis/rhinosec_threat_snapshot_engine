@@ -1,4 +1,4 @@
-name: Deep application security scan
+name: AppSecureAI/automation-action@v1.2.3
 
 on:
   push:
@@ -96,7 +96,7 @@ jobs:
 
       - name: Scan dependencies and container configuration
         if: always()
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@0.36.0
         with:
           scan-type: fs
           scan-ref: .
