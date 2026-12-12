@@ -94,7 +94,7 @@ jobs:
           sarif_file: opengrep-results.sarif
           category: opengrep
 
-      - name: Scan dependencies and container configuration
+      - name: Aqua Security Trivy
         if: always()
         uses: aquasecurity/trivy-action@0.36.0
         with:
